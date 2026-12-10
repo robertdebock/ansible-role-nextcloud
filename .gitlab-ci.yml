@@ -25,9 +25,9 @@ molecule:
       - image: "enterpriselinux"
         tag: "9"
       - image: "ubuntu"
-        tag: "latest"
+        tag: "24.04"
       - image: "ubuntu"
-        tag: "jammy"
+        tag: "22.04"
 
 galaxy:
   image: python:3.13
